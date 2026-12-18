@@ -1,0 +1,51 @@
+{
+    "SINK.sink2": {
+        "ConnectionCreatedCount": "1",
+        "BatchCompleteCount": "10",
+        "EventWriteFail": "0",
+        "BatchEmptyCount": "49",
+        "EventDrainAttemptCount": "1000",
+        "StartTime": "1797156344075",
+        "BatchUnderflowCount": "0",
+        "ChannelReadFail": "0",
+        "ConnectionFailedCount": "0",
+        "Type": "SINK",
+        "ConnectionClosedCount": "1",
+        "EventDrainSuccessCount": "1000",
+        "StopTime": "0"
+    },
+    "SOURCE.source2": {
+        "KafkaEventGetTimer": "752",
+        "AppendBatchAcceptedCount": "0",
+        "EventAcceptedCount": "1000",
+        "AppendReceivedCount": "0",
+        "StartTime": "1797156344834",
+        "AppendBatchReceivedCount": "0",
+        "KafkaCommitTimer": "279",
+        "EventReceivedCount": "1000",
+        "Type": "SOURCE",
+        "KafkaEmptyCount": "41",
+        "OpenConnectionCount": "0",
+        "AppendAcceptedCount": "0",
+        "StopTime": "0"
+    },
+    "CHANNEL.channel2": {
+        "Unhealthy": "0",
+        "ChannelSize": "0",
+        "StartTime": "1797156343390",
+        "EventTakeAttemptCount": "1049",
+        "Open": "true",
+        "CheckpointWriteErrorCount": "0",
+        "ChannelCapacity": "100000",
+        "ChannelFillPercentage": "0.0",
+        "EventTakeErrorCount": "0",
+        "Type": "CHANNEL",
+        "EventTakeSuccessCount": "1000",
+        "Closed": "0",
+        "CheckpointBackupWriteErrorCount": "0",
+        "EventPutAttemptCount": "1000",
+        "EventPutSuccessCount": "1000",
+        "EventPutErrorCount": "0",
+        "StopTime": "0"
+    }
+}

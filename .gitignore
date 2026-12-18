@@ -1,0 +1,30 @@
+# Credentials
+.env
+*.env
+*.token
+*.pem
+*.key
+
+# Raw data
+dataset/
+*.log
+kafka_validation_source.txt
+
+# Runtime files
+checkpoints/
+logs/
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+*.tmp
+*.swp
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
